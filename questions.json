@@ -1,0 +1,6 @@
+[
+  {
+    "text": "Did Seiko Epson Corporation announce any changes to its dividend policy in the annual report? If there is no mention, return False.",
+    "kind": "boolean"
+  }
+]
